@@ -10,15 +10,6 @@ int main(){
             printf("A producao do %d setor, do dia %d foi: ", i + 1, j + 1);
             scanf("%f", &setores[i][j]);
         }
-        
-    }
-    
-    printf("\nMatriz informada: \n");
-    for (i = 0; i < 3; i++){ 
-        for (j = 0; j < 7; j++) {
-            printf("%.2f ", setores[i][j]);
-        }
-        printf("\n");
     }
     
     for (i = 0; i < 3; i++){
