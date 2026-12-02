@@ -10,16 +10,17 @@ int main(){
             printf("A producao do %d setor, do dia %d foi: ", i + 1, j + 1);
             scanf("%f", &setores[i][j]);
         }
+        printf("\n");
     }
     
     for (i = 0; i < 3; i++){
         if (setores[i][0] < setores[i][6]){
             crescimento++;
-            printf("\nO setor %d apresentou um crescimento.", i + 1);
+            printf("O setor %d apresentou um crescimento.\n", i + 1);
         }
     }
     
-    printf("\n\nTotal de setores com crescimento: %d", crescimento);
+    printf("\nTotal de setores com crescimento: %d", crescimento);
 
     return 0;
 }
