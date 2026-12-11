@@ -20,11 +20,11 @@ int main(){
     printf("Digite o segundo numero: ");
     scanf("%d", &numero2);
 
-    printf("\nAtes da ordenacao: %d e %d\n", numero1, numero2);
+    printf("\nAntes da ordenacao: %d e %d\n", numero1, numero2);
     
     ordenar(&numero1, &numero2);
     
-    printf("Depos da ordenacao: %d e %d\n", numero1, numero2);
+    printf("Depois da ordenacao: %d e %d\n", numero1, numero2);
 
     return 0;
 }
