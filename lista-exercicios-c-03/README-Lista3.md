@@ -67,4 +67,4 @@ Os três últimos exercícios combinam os conteúdos anteriores no desenvolvimen
 
 Esta lista foi desenvolvida no contexto acadêmico da disciplina de Algoritmos e Pensamento Computacional. Os códigos possuem finalidade educacional e representam a aplicação integrada dos conhecimentos adquiridos ao longo da disciplina, com foco no raciocínio lógico, na modularização e na manipulação de dados em linguagem C.
 
-A resolução dos exercícios está em andamento, com os códigos sendo adicionados conforme o avanço dos estudos.
+A resolução dos **38 exercícios foi concluída em dezembro de 2026**, incluindo os três desafios integradores. Os códigos permanecem disponíveis como registro da prática e para consultas futuras.
