@@ -16,7 +16,6 @@ float calcularMedia(float notas[]){
     for (int i = 0; i < MAX_NOTAS; i++){
         soma += notas[i];
     }
-
     return soma / MAX_NOTAS;
 }
 
@@ -29,7 +28,6 @@ void cadastrarAluno(struct Aluno alunos[], float notas[][MAX_NOTAS], int *qtd_al
     int i = *qtd_alunos;
 
     printf("\n=== CADASTRO DE ALUNO ===\n");
-
     printf("Digite o nome do aluno: ");
     scanf(" %99[^\n]", alunos[i].nome);
 
@@ -55,7 +53,6 @@ void listarAlunos(struct Aluno alunos[], float notas[][MAX_NOTAS], int qtd_aluno
     }
 
     printf("\n=== ALUNOS CADASTRADOS ===\n");
-
     for (int i = 0; i < qtd_alunos; i++){
 
         printf("\nAluno %d\n", i + 1);
@@ -104,7 +101,6 @@ void buscarAluno(struct Aluno alunos[], float notas[][MAX_NOTAS], int qtd_alunos
             return;
         }
     }
-
     printf("\nAluno nao encontrado!\n");
 }
 
